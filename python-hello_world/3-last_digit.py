@@ -5,7 +5,7 @@ k = 1
 if number < 0:
     k = -1
     number = -number
-last = number % 10
+last = k*(number % 10)
 if last == 0:
     result = "and is 0"
 elif last > 5:
