@@ -4,4 +4,4 @@ def add(a, b):
         result = a+b
         return result
     except:
-        return "Error"
+        return "Traceback (most recent call last):"
