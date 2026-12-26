@@ -12,4 +12,4 @@ elif last > 5:
     result = "and is greater than 5"
 else:
     result = "and is less than 6 and not 0"
-print("Last digit of", k*number, "is", k*last, result)
+print("Last digit of", k*number, "is", last, result)
